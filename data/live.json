@@ -1,15 +1,5 @@
 {
- "aircraft": [
-  {
-   "alt": 4375,
-   "gs": 200.8,
-   "lat": 32.623,
-   "lon": -96.585,
-   "nearAirport": null,
-   "track": 315.0,
-   "type": "E55P"
-  }
- ],
+ "aircraft": [],
  "airports": {
   "ADS": {
    "elev": 644,
@@ -94,5 +84,5 @@
   "SF50": "Cirrus Vision Jet",
   "WW24": "Westwind"
  },
- "updated": "2026-12-03T10:51-06:00"
+ "updated": "2026-12-04T03:03-06:00"
 }
