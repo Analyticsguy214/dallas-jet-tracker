@@ -1,5 +1,33 @@
 {
- "aircraft": [],
+ "aircraft": [
+  {
+   "alt": "ground",
+   "gs": 0.0,
+   "lat": 32.817,
+   "lon": -97.354,
+   "nearAirport": null,
+   "track": null,
+   "type": "F2TH"
+  },
+  {
+   "alt": 4650,
+   "gs": 261.6,
+   "lat": 32.571,
+   "lon": -96.775,
+   "nearAirport": null,
+   "track": 57.65,
+   "type": "GLF6"
+  },
+  {
+   "alt": 4700,
+   "gs": 263.8,
+   "lat": 33.2,
+   "lon": -96.43,
+   "nearAirport": null,
+   "track": 232.39,
+   "type": "GLF4"
+  }
+ ],
  "airports": {
   "ADS": {
    "elev": 644,
@@ -84,5 +112,5 @@
   "SF50": "Cirrus Vision Jet",
   "WW24": "Westwind"
  },
- "updated": "2026-12-10T04:48-06:00"
+ "updated": "2026-12-10T21:59-06:00"
 }
