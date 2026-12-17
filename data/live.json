@@ -1,85 +1,67 @@
 {
  "aircraft": [
   {
-   "alt": 2200,
-   "gs": 218.2,
-   "lat": 32.787,
-   "lon": -97.354,
+   "alt": 2900,
+   "gs": 219.3,
+   "lat": 32.729,
+   "lon": -97.402,
    "nearAirport": null,
-   "track": 173.95,
-   "type": "C750"
+   "track": 166.28,
+   "type": "LJ60"
   },
   {
-   "alt": 1300,
-   "gs": 105.5,
-   "lat": 32.676,
-   "lon": -97.108,
+   "alt": 1150,
+   "gs": 95.9,
+   "lat": 32.788,
+   "lon": -97.355,
    "nearAirport": null,
-   "track": 9.82,
-   "type": "C525"
-  },
-  {
-   "alt": 43000,
-   "gs": 367.4,
-   "lat": 33.17,
-   "lon": -97.009,
-   "nearAirport": null,
-   "track": 331.55,
-   "type": "E55P"
-  },
-  {
-   "alt": 475,
-   "gs": 121.7,
-   "lat": 32.85,
-   "lon": -96.862,
-   "nearAirport": "DAL",
-   "track": 136.33,
-   "type": "C560"
-  },
-  {
-   "alt": 4000,
-   "gs": 236.2,
-   "lat": 33.264,
-   "lon": -96.852,
-   "nearAirport": null,
-   "track": 187.79,
-   "type": "H25B"
+   "track": 352.21,
+   "type": "E545"
   },
   {
    "alt": "ground",
-   "gs": 0.0,
-   "lat": 32.969,
-   "lon": -96.835,
+   "gs": 18.5,
+   "lat": 32.966,
+   "lon": -96.834,
    "nearAirport": "ADS",
    "track": null,
-   "type": "C68A"
+   "type": "C560"
   },
   {
-   "alt": 3600,
-   "gs": 237.8,
-   "lat": 32.802,
-   "lon": -96.795,
+   "alt": 1200,
+   "gs": 103.9,
+   "lat": 32.813,
+   "lon": -96.806,
    "nearAirport": null,
-   "track": 137.39,
-   "type": "E35L"
+   "track": 315.39,
+   "type": "CL60"
   },
   {
-   "alt": 15175,
-   "gs": 287.4,
-   "lat": 32.884,
-   "lon": -96.696,
+   "alt": 1875,
+   "gs": 119.5,
+   "lat": 32.607,
+   "lon": -96.781,
    "nearAirport": null,
-   "track": 330.85,
-   "type": "C680"
+   "track": 313.98,
+   "type": "C25B"
   },
   {
-   "alt": 11025,
-   "gs": 298.5,
-   "lat": 32.887,
-   "lon": -96.475,
+   "alt": 3875,
+   "gs": 243.2,
+   "lat": 32.918,
+   "lon": -96.642,
    "nearAirport": null,
-   "track": 55.51,
-   "type": "SF50"
+   "track": 146.57,
+   "type": "CL35"
+  },
+  {
+   "alt": 41000,
+   "gs": 410.7,
+   "lat": 32.63,
+   "lon": -96.619,
+   "nearAirport": null,
+   "track": 8.68,
+   "type": "E55P"
   }
  ],
  "airports": {
@@ -166,5 +148,5 @@
   "SF50": "Cirrus Vision Jet",
   "WW24": "Westwind"
  },
- "updated": "2026-12-16T13:43-06:00"
+ "updated": "2026-12-16T19:05-06:00"
 }
