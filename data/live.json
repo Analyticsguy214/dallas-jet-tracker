@@ -1,5 +1,69 @@
 {
- "aircraft": [],
+ "aircraft": [
+  {
+   "alt": 8675,
+   "gs": 284.5,
+   "lat": 32.523,
+   "lon": -97.063,
+   "nearAirport": null,
+   "track": 132.72,
+   "type": "C68A"
+  },
+  {
+   "alt": "ground",
+   "gs": 0.0,
+   "lat": 32.682,
+   "lon": -96.865,
+   "nearAirport": null,
+   "track": null,
+   "type": "FA50"
+  },
+  {
+   "alt": "ground",
+   "gs": 0.0,
+   "lat": 32.975,
+   "lon": -96.837,
+   "nearAirport": "ADS",
+   "track": null,
+   "type": "FA20"
+  },
+  {
+   "alt": 1100,
+   "gs": 167.0,
+   "lat": 32.957,
+   "lon": -96.832,
+   "nearAirport": "ADS",
+   "track": 161.13,
+   "type": "C650"
+  },
+  {
+   "alt": 3775,
+   "gs": 220.2,
+   "lat": 33.293,
+   "lon": -96.728,
+   "nearAirport": null,
+   "track": 165.27,
+   "type": "C560"
+  },
+  {
+   "alt": 4200,
+   "gs": 237.9,
+   "lat": 32.855,
+   "lon": -96.726,
+   "nearAirport": null,
+   "track": 317.73,
+   "type": "E50P"
+  },
+  {
+   "alt": 5775,
+   "gs": 250.2,
+   "lat": 33.163,
+   "lon": -96.503,
+   "nearAirport": null,
+   "track": 237.07,
+   "type": "CL35"
+  }
+ ],
  "airports": {
   "ADS": {
    "elev": 644,
@@ -84,5 +148,5 @@
   "SF50": "Cirrus Vision Jet",
   "WW24": "Westwind"
  },
- "updated": "2026-12-18T01:31-06:00"
+ "updated": "2026-12-18T08:23-06:00"
 }
