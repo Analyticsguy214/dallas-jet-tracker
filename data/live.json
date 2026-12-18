@@ -1,85 +1,40 @@
 {
  "aircraft": [
   {
-   "alt": 600,
-   "gs": 107.1,
-   "lat": 32.804,
-   "lon": -97.358,
+   "alt": 1825,
+   "gs": 183.4,
+   "lat": 32.856,
+   "lon": -97.371,
    "nearAirport": null,
-   "track": 351.95,
-   "type": "C25M"
+   "track": 342.55,
+   "type": "LJ45"
   },
   {
-   "alt": 6250,
-   "gs": 272.1,
-   "lat": 33.125,
-   "lon": -97.346,
-   "nearAirport": null,
-   "track": 351.33,
-   "type": "C68A"
-  },
-  {
-   "alt": 2700,
-   "gs": 217.0,
-   "lat": 32.624,
-   "lon": -97.341,
-   "nearAirport": null,
-   "track": 9.55,
-   "type": "HDJT"
-  },
-  {
-   "alt": 625,
-   "gs": 112.0,
-   "lat": 32.864,
-   "lon": -97.026,
-   "nearAirport": "DFW",
-   "track": 0.51,
-   "type": "C68A"
-  },
-  {
-   "alt": 325,
-   "gs": 125.2,
-   "lat": 32.832,
-   "lon": -96.841,
-   "nearAirport": "DAL",
-   "track": 315.32,
-   "type": "G280"
-  },
-  {
-   "alt": "ground",
-   "gs": 0.0,
-   "lat": 32.97,
-   "lon": -96.835,
+   "alt": 400,
+   "gs": 62.6,
+   "lat": 32.96,
+   "lon": -96.833,
    "nearAirport": "ADS",
-   "track": null,
-   "type": "HDJT"
+   "track": 340.41,
+   "type": "H25B"
   },
   {
-   "alt": 4725,
-   "gs": 210.0,
-   "lat": 33.093,
-   "lon": -96.666,
+   "alt": 1425,
+   "gs": 140.7,
+   "lat": 32.799,
+   "lon": -96.789,
    "nearAirport": null,
-   "track": 162.26,
-   "type": "C750"
+   "track": 315.86,
+   "type": "CL35"
   },
   {
-   "alt": 2700,
-   "gs": 199.3,
-   "lat": 32.751,
-   "lon": -96.663,
+   "alt": 5725,
+   "gs": 263.2,
+   "lat": 33.163,
+   "lon": -96.471,
    "nearAirport": null,
-   "track": 261.34,
-   "type": "C68A"
-  },
-  {
-   "alt": 20425,
-   "gs": 443.6,
-   "lat": 33.106,
-   "lon": -96.504,
-   "nearAirport": null,
-   "track": 99.08,
-   "type": "G150"
+   "track": 199.54,
+   "type": "C700"
   }
  ],
  "airports": {
@@ -166,5 +121,5 @@
   "SF50": "Cirrus Vision Jet",
   "WW24": "Westwind"
  },
- "updated": "2026-12-17T16:46-06:00"
+ "updated": "2026-12-17T19:51-06:00"
 }
