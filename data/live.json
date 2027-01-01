@@ -3,11 +3,11 @@
   {
    "alt": "ground",
    "gs": 0.0,
-   "lat": 32.846,
-   "lon": -96.84,
-   "nearAirport": "DAL",
+   "lat": 32.913,
+   "lon": -97.035,
+   "nearAirport": "DFW",
    "track": null,
-   "type": "C68A"
+   "type": "H25B"
   }
  ],
  "airports": {
@@ -94,5 +94,5 @@
   "SF50": "Cirrus Vision Jet",
   "WW24": "Westwind"
  },
- "updated": "2026-12-31T20:58-06:00"
+ "updated": "2027-01-01T04:45-06:00"
 }
